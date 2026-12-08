@@ -41,12 +41,7 @@
 </template>
 
 <script>
-import { Link } from '@inertiajs/vue3';
-
 export default {
     name: 'MusicLayout',
-    components: {
-        Link,
-    }
 }
 </script>
