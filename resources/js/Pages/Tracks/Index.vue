@@ -1,7 +1,7 @@
 <template>
     <MusicLayout>
         <template #title>
-            Mes musiques
+            Musiques
         </template>
 
         <template #action>
